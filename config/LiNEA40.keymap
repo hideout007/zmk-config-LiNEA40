@@ -58,7 +58,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,
+            //スクロール方向を逆転,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -67,19 +67,9 @@
     combos {
         compatible = "zmk,combos";
 
-        ZenkakuHankaku {
-            bindings = <&kp GRAVE>;
-            key-positions = <11 12>;
-        };
-
         DeleteKey {
             bindings = <&kp DEL>;
             key-positions = <7 8>;
-        };
-
-        InsertKey {
-            bindings = <&kp INS>;
-            key-positions = <6 7>;
         };
 
         CenterClick {
@@ -104,17 +94,17 @@
 
         brackets {
             bindings = <&Brackets>;
-            key-positions = <0 1>;
+            key-positions = <1 2>;
         };
 
         parenthesis {
             bindings = <&Parenthesis>;
-            key-positions = <10 11>;
+            key-positions = <11 12>;
         };
 
         anglebrackets {
             bindings = <&AngleBrackets>;
-            key-positions = <20 21>;
+            key-positions = <21 22>;
         };
 
         braces {
@@ -125,6 +115,11 @@
         PW {
             bindings = <&PW>;
             key-positions = <9 36>;
+        };
+
+        Tab {
+            bindings = <&kp TAB>;
+            key-positions = <9 8>;
         };
     };
 
@@ -186,10 +181,10 @@
 
         default_layer {
             bindings = <
-&lt 6 Q             &kp W             &kp E               &kp R         &kp T                                         &kp Y          &kp U  &kp I           &kp O           &kp P
-&kp A               &kp S             &kp D               &kp F         &kp G                                         &kp H          &kp J  &kp K           &kp L           &kp BACKSPACE
-&kp Z               &kp X             &kp C               &kp V         &kp B                                         &kp N          &kp M  &kp COMMA       &kp UP_ARROW    &lt 4 DOT
-&mt LEFT_SHIFT ESC  &kp LEFT_CONTROL  &mt LEFT_ALT GRAVE  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt 5 SPACE    &lt 2 ENTER  &lt 3 LC(DEL)         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+&lt 6 Q             &kp W             &kp E               &kp R         &kp T                                         &kp Y            &kp U  &kp I           &kp O           &kp P
+&kp A               &kp S             &kp D               &kp F         &kp G                                         &kp H            &kp J  &kp K           &kp L           &kp BACKSPACE
+&kp Z               &kp X             &kp C               &kp V         &kp B                                         &kp N            &kp M  &kp COMMA       &kp UP_ARROW    &lt 4 DOT
+&mt LEFT_SHIFT ESC  &kp LEFT_CONTROL  &mt LEFT_ALT GRAVE  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt 5 SPACE    &lt 2 ENTER  &lt (3) LC(DEL)         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
